@@ -1,59 +1,7 @@
-# ÍNDICE
-### Introducción
+# Kleine Gesselschaft
 
-
-### Objetivo del Proyecto
-
-
-### Alcance
- - 3.1. Alcance Deseable
- - 3.2. Alcance Mínimo
-
-
-### Temas a Investigar
- - 4.1. Bibliotecas y Frameworks
- - 4.2. Herramientas de Guardado de Información
- - 4.3. Assets para el Proyecto
- - 4.4. Música y Efectos Sonoros
-
-
-### Descripción de la Propuesta
- - 5.1. Concepto y Trama del Juego
- - 5.2. Vista y Aspecto Gráfico
- - 5.3. Controles del Juego
- - 5.4. Mecánicas de Juego
- - 5.5. Reglas y Objetivos
- - 5.6. Diseño de Niveles y Mapas
- - 5.7. Personajes y Elementos del Juego
-
-
-### Personajes Jugables
-
-
-### PNJs
-
-
-### Criaturas
-
-
-### Elementos del Juego
-
-
-### Multijugador
- - 6.1. Descripción General
- - 6.2. Modos de Juego
-
-
-### Aportes del Proyecto
-
-
-
-
-
-
-
-### introducción
-## Objetivo
+## introducción
+### Objetivo
 El objetivo de nuestro videojuego es generar un tipo de videojuego parecido al de mundo gaturro, club penguin, there.com, habbo etc. pero con nuestros propios personajes, mapas, diseños etc. con el fin de que sea en red y masivo, o sea que, al menos 5 a 10 jugadores puedan conectarse a una misma partida y tengan posibilidad de hacerse amigos, interactuar por chat, jugar minijuegos de forma individual o con varios, ver las casas o mapas de cada uno de los personajes etc.
 Este proyecto se programara usando la última versión de java y LibGdx para la interfaz gráfica, aplicando todos los conocimientos en POO y redes que hemos adquirido. Nuestro objetivo final es al menos tener un videojuego en red jugable básico y haber desarrollado nuestras habilidades creativas y de programación. 
 
