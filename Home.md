@@ -4,6 +4,7 @@
 ### Objetivo
 El objetivo de nuestro videojuego es generar un tipo de videojuego parecido al de mundo gaturro, club penguin, there.com, habbo etc. pero con nuestros propios personajes, mapas, diseños etc. con el fin de que sea en red y masivo, o sea que, al menos 5 a 10 jugadores puedan conectarse a una misma partida y tengan posibilidad de hacerse amigos, interactuar por chat, jugar minijuegos de forma individual o con varios, ver las casas o mapas de cada uno de los personajes etc.
 Este proyecto se programara usando la última versión de java y LibGdx para la interfaz gráfica, aplicando todos los conocimientos en POO y redes que hemos adquirido. Nuestro objetivo final es al menos tener un videojuego en red jugable básico y haber desarrollado nuestras habilidades creativas y de programación. 
+
 ![image](https://github.com/user-attachments/assets/65fd5ab2-650a-4874-902f-c828cd579ef4)
 ![image](https://github.com/user-attachments/assets/302ddde8-e83a-445c-96c0-620f165b6ead)
 ![image](https://github.com/user-attachments/assets/aa4d3d1c-2502-45a1-be51-178564061099)
@@ -59,6 +60,7 @@ El juego se va a llamar “kleine Gesellschaft” y el mismo va a consistir en u
 
 
 ### Vista y Aspecto Gráfico
+
 ![image](https://github.com/user-attachments/assets/78003b78-0471-4dfe-bb5e-39911af78e91)
 
 
@@ -100,7 +102,9 @@ Interacción: El mouse se utiliza, además, para interactuar con objetos y perso
 Personajes Jugables: Los jugadores pueden personalizar sus avatares, eligiendo entre diferentes apariencias.
 
  **Diseño, personalizacion y inventario pensado para el juego.**
+
 ![image](https://github.com/user-attachments/assets/1fc1b2ab-d9e0-401b-b4b0-6215882754d2)
+
 La idea es usar un estilo “chibi” personalizable para que los usuarios puedan personalizarlo a su gusto.
 
 
