@@ -48,3 +48,9 @@ Implementamos animaciones básicas para que el personaje dé la impresión de ca
 
  Video que seguimos para las animaciones:  
 [LibGDX Character Animation - YouTube](https://youtu.be/MNPuGion4Gk?si=Aze1p_6P0emW6B8U)
+
+Video propio explicando y demostrando:
+
+
+https://github.com/user-attachments/assets/40b880b0-1fe6-4cf0-aba1-7137ec68d5f6
+
